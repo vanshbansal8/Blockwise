@@ -38,6 +38,10 @@
   ],
   "rewrites": [
     {
+      "source": "/((?!api/|privacy|terms|cookies|legal\\.css|OFL\\.txt|maintenance|og-image\\.png|icon-|apple-touch-icon\\.png|manifest\\.webmanifest|sw\\.js|robots\\.txt|sitemap\\.xml).*)",
+      "destination": "/api/maintenance"
+    },
+    {
       "source": "/p/:slug",
       "destination": "/api/page?slug=:slug"
     }
